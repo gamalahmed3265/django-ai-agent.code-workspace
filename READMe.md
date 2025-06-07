@@ -1,3 +1,5 @@
+# django-ai-agent.code-workspace
+
 ## 1. Create Venv
 
 ```bash
@@ -16,5 +18,10 @@
     pip install -r .\requirements.txt
 
 ```
-# django-ai-agent.code-workspace
-# django-ai-agent.code-workspace
+
+## 3. Start Project
+
+```bash
+    t> python -m django startproject projectName .
+
+```
